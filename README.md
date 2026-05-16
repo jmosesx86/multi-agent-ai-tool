@@ -23,9 +23,9 @@ A router agent decides which specialist should handle the request.
 
 ## Environment Variables
 
-OPENAI_API_KEY=your_openai_key
-ALPHA_VANTAGE_API_KEY=your_alpha_vantage_key
-EXCHANGE_API_KEY=your_exchange_rate_api_key
+- OPENAI_API_KEY=your_openai_key
+- ALPHA_VANTAGE_API_KEY=your_alpha_vantage_key
+- EXCHANGE_API_KEY=your_exchange_rate_api_key
 
 ---
 
